@@ -1,0 +1,27 @@
+public class ArrayComparison {
+    public static void main(String[] args) {
+        int[] arr1 = {1, 2, 3, 4, 5};
+        int[] arr2 = {1, 2, 3, 4, 5};
+
+        boolean identical = true;
+
+        // Check length first
+        if (arr1.length != arr2.length) {
+            identical = false;
+        } else {
+            // Compare elements one by one
+            for (int i = 0; i < arr1.length; i++) {
+                if (arr1[i] != arr2[i]) {
+                    identical = false;
+                    break;
+                }
+            }
+        }
+
+        if (identical) {
+            System.out.println("Arrays are identical.");
+        } else {
+            System.out.println("Arrays are NOT identical.");
+        }
+    }
+}
